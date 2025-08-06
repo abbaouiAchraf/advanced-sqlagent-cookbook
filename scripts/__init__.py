@@ -1,0 +1,1 @@
+"""Database initialization scripts for the Advanced SQL Agent."""
